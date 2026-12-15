@@ -1,6 +1,8 @@
-body {
-  font-family: sans-serif;
-  padding: 2rem;
-  background-color: powder blue;
-  color: #333;
+[data-bs-theme=dark] {
+  --bs-primary: #343a40;
+  --bs-primary-rgb: 52, 58, 64;
+}
+
+.bg-muted {
+  background-color: #343a40;
 }
